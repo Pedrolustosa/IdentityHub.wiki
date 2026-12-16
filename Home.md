@@ -8,7 +8,7 @@ IdentityHub centralizes authentication, authorization, and access administration
 
 ### Overview and architecture
 - [[Overview|Overview]]
-- [[System Architecture|Architecture]]
+- [[System Architecture|System Architecture]]
 - [[Technology Stack|Technology-Stack]]
 
 ### Identity and access
@@ -23,7 +23,7 @@ IdentityHub centralizes authentication, authorization, and access administration
 
 ### Development
 - [[Client Application|Client-Application]]
-- [[Testing and Continuous Integration|Testing-and-CITesting and Continuous Integration]]
+- [[Testing and Continuous Integration|Testing and Continuous Integration]]
 - [[Environment Configuration|Environment Configuration]]
 - [[Architecture Decision Records|Architecture Decision Records]]
 
