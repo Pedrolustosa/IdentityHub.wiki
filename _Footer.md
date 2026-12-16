@@ -1,12 +1,21 @@
 ---
 
-**IdentityHub**  
-*Self-Hosted Identity & Access Management Platform*
+<div align="center">
 
-[Repository](https://github.com/Pedrolustosa/IdentityHub) · [Issues & Support](https://github.com/Pedrolustosa/IdentityHub/issues) · [MIT License](https://github.com/Pedrolustosa/IdentityHub/blob/master/LICENSE)
+  <strong>IdentityHub</strong>
 
-.NET 10 · Angular 22 · OpenID Connect
+  <em>Self-Hosted Identity & Access Management Platform</em>
 
-Developed and maintained by [Pedro Lustosa](https://github.com/Pedrolustosa).
+  <a href="https://github.com/Pedrolustosa/IdentityHub">GitHub Repository</a>
+  ·
+  <a href="https://github.com/Pedrolustosa/IdentityHub/issues">Report an Issue</a>
+  ·
+  <a href="https://github.com/Pedrolustosa/IdentityHub/blob/master/LICENSE">MIT License</a>
 
-© 2026 IdentityHub. All rights reserved.
+  <sub>.NET 10 · Angular 22 · OpenID Connect</sub>
+
+  <sub>Developed and maintained by <a href="https://github.com/Pedrolustosa">Pedro Lustosa</a>.</sub>
+
+  <sub>© 2026 IdentityHub · Licensed under the MIT License.</sub>
+
+</div>
