@@ -12,20 +12,20 @@ IdentityHub centralizes authentication, authorization, and access administration
 - [[Technology Stack|Technology-Stack]]
 
 ### Identity and access
-- [[Authentication and Account Management|Authentication]]
-- [[Access Control|Access-Control]]
-- [[OpenID Connect|OpenID-Connect]]
+- [[Authentication and Account Management|Authentication and Account Management]]
+- [[Access Control|Access Control]]
+- [[OpenID Connect|OpenID Connect]]
 
 ### Administration and operations
-- [[Administration and Audit|Administration-and-Audit]]
+- [[Administration and Audit|Administration and Audit]]
 - [[Security|Security]]
-- [[Operations and Deployment|Operations-and-Deployment]]
+- [[Operations and Deployment|Operations and Deployment]]
 
 ### Development
 - [[Client Application|Client-Application]]
-- [[Testing and Continuous Integration|Testing-and-CI]]
-- [[Environment Configuration|Configuration]]
-- [[Architecture Decision Records|Architecture-Decisions]]
+- [[Testing and Continuous Integration|Testing-and-CITesting and Continuous Integration]]
+- [[Environment Configuration|Environment Configuration]]
+- [[Architecture Decision Records|Architecture Decision Records]]
 
 ## Repository and additional documentation
 
